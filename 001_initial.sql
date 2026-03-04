@@ -7,7 +7,7 @@ CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 -- Properties table
 CREATE TABLE properties (
     id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
-    name VARCHAR(255) NOT NULL,
+    name VARCHAR(255) NOT NULL,cd "D:\offline pos\hotelpos-nepal"
     address TEXT,
     pan_number VARCHAR(20),
     vat_number VARCHAR(20),
